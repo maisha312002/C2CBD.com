@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Contact Us{% endblock %}
+
+{% block content %}
+
+<section class="contact-banner">
+
+    <div class="overlay"></div>
+
+    <div class="container text-center">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            We'd love to discuss your compliance requirements.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="container py-5">
+
+<div class="row g-5">
+
+<!-- LEFT -->
+
+<div class="col-lg-4">
+
+<div class="contact-info">
+
+<h3>Get In Touch</h3>
+
+<div class="info-box">
+
+<h5>📍 Bangladesh Office</h5>
+
+<p>
+House 578/1, Road 06<br>
+West Nakhalpara,<br>
+Tejgaon, Dhaka
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h5>📍 Japan Office</h5>
+
+<p>
+Tokyo, Japan
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h5>☎ Phone</h5>
+
+<p>+880 1XXXXXXXXX</p>
+
+</div>
+
+<div class="info-box">
+
+<h5>✉ Email</h5>
+
+<p>info@compliance2compliancebd.com</p>
+
+</div>
+
+<div class="info-box">
+
+<h5>🟢 WhatsApp</h5>
+
+<p>+880 1XXXXXXXXX</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT -->
+
+<div class="col-lg-8">
+
+<div class="contact-card">
+
+<h3 class="mb-4">
+Send Us a Message
+</h3>
+
+<form method="post">
+
+{% csrf_token %}
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+{{ form.full_name }}
+</div>
+
+<div class="col-md-6 mb-3">
+{{ form.email }}
+</div>
+
+</div>
+
+<div class="mb-3">
+{{ form.subject }}
+</div>
+
+<div class="mb-3">
+{{ form.message }}
+</div>
+
+<button class="btn btn-warning btn-lg">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container pb-5">
+
+<div class="ratio ratio-21x9">
+
+<iframe
+src="https://www.google.com/maps?q=Tejgaon,Dhaka&output=embed"
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+
+{% endblock %}

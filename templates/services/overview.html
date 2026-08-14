@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Our Services — C2C{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p class="lead">Consultancy, documentation, and training across the full compliance spectrum.</p>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row g-4">
+        {% for slug, service in services.items %}
+        <div class="col-md-6 col-lg-4">
+            <div class="card service-card h-100 p-4">
+                <h5>{{ service.title }}</h5>
+                <p class="text-muted">{{ service.intro|truncatewords:22 }}</p>
+                <a href="{% url 'service_detail' slug %}" class="btn btn-outline-primary mt-auto">Learn More</a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

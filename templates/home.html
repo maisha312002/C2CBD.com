@@ -1,0 +1,197 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}C2C — Social, Environmental & Chemical Compliance Consulting{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="row align-items-center gy-5">
+
+            <!-- Left Content -->
+            <div class="col-lg-7">
+                <span class="hero-tag">
+                    Trusted Compliance & Sustainability Partner
+                </span>
+
+                <h1 class="mt-3">
+                    Compliance Today.<br>
+                    Sustainable Tomorrow.
+                </h1>
+
+                <p class="hero-text mt-4">
+                    Compliance2Compliance BD (C2C) helps manufacturers,
+                    exporters, buying houses, and global brands achieve
+                    international standards in social, environmental,
+                    chemical compliance and sustainability.
+                </p>
+
+                <div class="hero-buttons mt-4">
+                    <a href="{% url 'contact' %}" class="btn btn-warning btn-lg me-3">
+                        Talk to Us
+                    </a>
+
+                    <a href="{% url 'services_overview' %}" class="btn btn-outline-light btn-lg">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Card -->
+            <div class="col-lg-5">
+                <div class="hero-card">
+                    <h4>Our Expertise</h4>
+
+                    <ul class="list-unstyled mt-4">
+                        <li>✔ Social Compliance</li>
+                        <li>✔ Chemical Compliance</li>
+                        <li>✔ Environmental Compliance</li>
+                        <li>✔ Sustainability Consulting</li>
+                        <li>✔ Factory Assessment</li>
+                        <li>✔ Industrial Training</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+
+    <div class="row g-4">
+
+        <!-- About -->
+        <div class="col-lg-4">
+
+            <div class="feature-card">
+
+                <img src="{% static 'images/about.jpg' %}" alt="About">
+
+                <div class="feature-content">
+
+                    <h3>About Us</h3>
+
+                    <p>
+                        We provide professional consultancy in social,
+                        environmental and chemical compliance.
+                    </p>
+
+                    <a href="{% url 'about' %}" class="btn btn-outline-success">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Services -->
+
+        <div class="col-lg-4">
+
+            <div class="feature-card">
+
+                <img src="{% static 'images/services.jpg' %}" alt="Services">
+
+                <div class="feature-content">
+
+                    <h3>Services</h3>
+
+                    <p>
+                        Social, Environmental, Chemical Compliance and
+                        Sustainability Consulting.
+                    </p>
+
+                    <a href="{% url 'services_overview' %}" class="btn btn-outline-success">
+                        Explore →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Training -->
+
+        <div class="col-lg-4">
+
+            <div class="feature-card">
+
+                <img src="{% static 'images/training.avif' %}" alt="Training">
+
+                <div class="feature-content">
+
+                    <h3>Training</h3>
+
+                    <p>
+                        Practical industrial training for workers,
+                        supervisors and management.
+                    </p>
+
+                    <a href="{% url 'training' %}" class="btn btn-outline-success">
+                        View Training →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="fiber-section py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="{% static 'images/natural_fiber.jpeg' %}"
+                     class="img-fluid rounded-4 shadow"
+                     alt="Natural Fiber">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <span class="text-success fw-semibold">
+                    Sustainable Materials
+                </span>
+
+                <h2 class="mt-2">
+                    Natural Fiber
+                </h2>
+
+                <p class="mt-3">
+                    We supply premium-quality Jute, Pineapple and Banana
+                    fiber for sustainable manufacturing and eco-friendly
+                    industries.
+                </p>
+
+                <a href="{% url 'fiber' %}"
+                   class="btn btn-success mt-3">
+
+                    Explore Natural Fiber
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

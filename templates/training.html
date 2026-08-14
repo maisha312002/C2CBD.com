@@ -1,0 +1,307 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Training | Compliance2Compliance BD{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="training-hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <span class="hero-badge">
+                    Professional Development
+                </span>
+
+                <h1>
+                    Professional Training
+                    <br>
+                    & Capacity Building
+                </h1>
+
+                <p>
+                    Industry-focused compliance training designed for
+                    management, supervisors, EHS professionals,
+                    compliance officers and factory workers.
+                </p>
+
+                <a href="{% url 'contact' %}" class="btn btn-warning btn-lg">
+                    Request Training
+                </a>
+
+            </div>
+
+            <div class="col-lg-5">
+
+                <img src="{% static 'images/training.avif' %}"
+                     class="img-fluid rounded-4 shadow-lg">
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Features -->
+
+<section class="container py-5">
+
+<div class="text-center mb-5">
+
+<h2>Why Choose Our Training?</h2>
+
+<p class="text-muted">
+Building skilled professionals through practical learning.
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<h1>👨‍🏫</h1>
+
+<h5>Expert Trainers</h5>
+
+<p>Industry professionals with years of practical experience.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<h1>🏭</h1>
+
+<h5>Factory Based</h5>
+
+<p>On-site practical training for real industrial environments.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<h1>📜</h1>
+
+<h5>Certification</h5>
+
+<p>Professional completion certificates for participants.</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-box">
+
+<h1>🌍</h1>
+
+<h5>Global Standards</h5>
+
+<p>Based on international compliance requirements.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Training Programs -->
+
+<section class="training-section">
+
+<div class="container">
+
+<h2 class="text-center mb-5">
+
+Training Programs
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>Social Compliance</h4>
+
+<p>
+BSCI, SEDEX, WRAP, Code of Conduct,
+Worker Rights.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>Environmental</h4>
+
+<p>
+ISO 14001, Waste Management,
+Water Management.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>Chemical Compliance</h4>
+
+<p>
+ZDHC, RSL, MRSL,
+Chemical Risk Management.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>EHS</h4>
+
+<p>
+Occupational Safety,
+Emergency Response,
+Fire Safety.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>HR & Labour Law</h4>
+
+<p>
+Labour Act,
+Payroll,
+Working Hours,
+Employee Welfare.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="program-card">
+
+<h4>Sustainability</h4>
+
+<p>
+ESG,
+Carbon Reduction,
+Sustainable Manufacturing.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Methodology -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2>Training Methodology</h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-step">
+            <div class="circle">1</div>
+            <h6>Assessment</h6>
+        </div>
+
+        <div class="timeline-step">
+            <div class="circle">2</div>
+            <h6>Planning</h6>
+        </div>
+
+        <div class="timeline-step">
+            <div class="circle">3</div>
+            <h6>Training</h6>
+        </div>
+
+        <div class="timeline-step">
+            <div class="circle">4</div>
+            <h6>Evaluation</h6>
+        </div>
+
+        <div class="timeline-step">
+            <div class="circle">5</div>
+            <h6>Certification</h6>
+        </div>
+
+    </div>
+
+</section>
+<!-- CTA -->
+
+<section class="training-cta">
+
+<div class="container text-center">
+
+<h2>
+
+Ready to Build a Stronger Workforce?
+
+</h2>
+
+<p>
+
+Let's design a customized training program for your organization.
+
+</p>
+
+<a href="{% url 'contact' %}" class="btn btn-warning btn-lg">
+
+Contact Us
+
+</a>
+
+</div>
+
+</section>
+
+{% endblock %}

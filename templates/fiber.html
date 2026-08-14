@@ -1,0 +1,366 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Natural Fiber — C2C{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="py-5 hero-fiber">
+    <div class="container">
+
+        <div class="row align-items-center gy-5">
+
+            <div class="col-lg-6">
+
+                <span class="hero-badge">
+                    Sustainable Natural Fibers
+                </span>
+
+                <h1 class="display-4 fw-bold mt-3">
+                    Premium Natural Fiber
+                    <br>
+                    for Global Industries
+                </h1>
+
+                <p class="lead text-muted mt-4">
+                    We supply premium quality Jute, Pineapple and Banana fibers
+                    for textile, composite, packaging and sustainable manufacturing
+                    industries worldwide.
+                </p>
+
+                <div class="mt-4">
+                    <a href="{% url 'contact' %}" class="btn btn-warning btn-lg me-3">
+                        Request a Quote
+                    </a>
+
+                    <a href="{% url 'contact' %}" class="btn btn-outline-success btn-lg">
+                        Contact Us
+                    </a>
+                </div>
+
+                <div class="row text-center mt-5">
+
+
+                    <div class="col-3">
+                        <h3 class="fw-bold text-success">100%</h3>
+                        <small>Natural</small>
+                    </div>
+
+                    <div class="col-3">
+                        <h3 class="fw-bold text-success">Eco</h3>
+                        <small>Friendly</small>
+                    </div>
+
+                    <div class="col-3">
+                        <h3 class="fw-bold text-success">Global</h3>
+                        <small>Export</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <img src="{% static 'images/NaturalFiber.jpeg' %}"
+                     class="img-fluid rounded-4 shadow-lg">
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Why Choose -->
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="fw-bold text-center">
+Why Natural Fiber?
+</h2>
+
+<p class="text-center text-muted mb-5">
+Sustainable alternatives for modern industries.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<div class="feature-icon">
+🌱
+</div>
+
+<h5>Eco Friendly</h5>
+
+<p>
+100% natural and environmentally safe.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<div class="feature-icon">
+♻️
+</div>
+
+<h5>Biodegradable</h5>
+
+<p>
+Completely decomposes without pollution.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<div class="feature-icon">
+🌍
+</div>
+
+<h5>Renewable</h5>
+
+<p>
+Produced from sustainable agricultural resources.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<div class="feature-icon">
+🚢
+</div>
+
+<h5>Export Quality</h5>
+
+<p>
+Prepared according to international standards.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Products -->
+
+<section class="py-5">
+
+<div class="container">
+
+<h2 class="text-center fw-bold mb-5">
+Our Natural Fiber Products
+</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow h-100">
+
+<img src="{% static 'images/jute.jpg' %}"
+class="card-img-top fiber-image">
+
+<div class="card-body">
+
+<h4>Jute Fiber</h4>
+
+<p class="text-muted">
+
+Known as the Golden Fiber of Bangladesh,
+jute is biodegradable, renewable and ideal
+for textiles, ropes, bags and packaging.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow h-100">
+
+<img src="{% static 'images/pineapple.jpeg' %}"
+class="card-img-top fiber-image">
+
+<div class="card-body">
+
+<h4>Pineapple Fiber</h4>
+
+<p class="text-muted">
+
+Premium Piña fiber extracted from pineapple
+leaves for eco-fashion, textiles and composites.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow h-100">
+
+<img src="{% static 'images/banana.jpeg' %}"
+class="card-img-top fiber-image">
+
+<div class="card-body">
+
+<h4>Banana Fiber</h4>
+
+<p class="text-muted">
+
+Agricultural waste converted into high-value,
+strong and biodegradable natural fiber.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Applications -->
+
+<section class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="fw-bold text-center mb-5">
+Industries We Serve
+</h2>
+
+<div class="row text-center g-4">
+
+<div class="col-md-3">
+
+<div class="application-card">
+
+<div class="display-4">👕</div>
+
+<h5 class="mt-3">
+Textile
+</h5>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="application-card">
+
+<div class="display-4">📦</div>
+
+<h5 class="mt-3">
+Packaging
+</h5>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="application-card">
+
+<div class="display-4">🏡</div>
+
+<h5 class="mt-3">
+Home Decor
+</h5>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="application-card">
+
+<div class="display-4">🏭</div>
+
+<h5 class="mt-3">
+Manufacturing
+</h5>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="cta-box">
+
+<h2 class="fw-bold">
+Looking for Sustainable Natural Fiber?
+</h2>
+
+<p class="lead">
+Partner with Compliance2Compliance BD for premium-quality
+natural fibers.
+</p>
+
+<a href="{% url 'contact' %}"
+class="btn btn-warning btn-lg">
+Contact Us
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

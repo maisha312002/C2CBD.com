@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}{{ service.title }} — C2C{% endblock %}
+
+{% block content %}
+{% load static %}
+
+<section class="service-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <nav aria-label="breadcrumb" class="mb-3">
+                    <ol class="breadcrumb text-white">
+                        <li class="breadcrumb-item">
+                            <a href="{% url 'services_overview' %}" class="text-white">
+                                Services
+                            </a>
+                        </li>
+
+                        <li class="breadcrumb-item active text-warning">
+                            {{ service.title }}
+                        </li>
+                    </ol>
+                </nav>
+
+                <span class="hero-tag">
+                    Professional Consultancy
+                </span>
+
+                <h1>{{ service.title }}</h1>
+
+                <p class="hero-text">
+                    {{ service.intro }}
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="{% url 'contact' %}"
+                       class="btn btn-warning btn-lg">
+                        Request Consultation
+                    </a>
+
+                    <a href="{% url 'services_overview' %}"
+                       class="btn btn-outline-light btn-lg">
+                        All Services
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-lg-8">
+            <p class="lead">{{ service.intro }}</p>
+
+            {% for group_name, items in service.groups %}
+            <h5 class="mt-4">{{ group_name }}</h5>
+            <ul>
+                {% for item in items %}
+                <li>{{ item }}</li>
+                {% endfor %}
+            </ul>
+            {% endfor %}
+
+            <h5 class="mt-4">Our Approach</h5>
+            <ol>
+                {% for step in service.approach %}
+                <li>{{ step }}</li>
+                {% endfor %}
+            </ol>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card p-4">
+                <h5>Benefits</h5>
+                <ul class="mb-3">
+                    {% for benefit in service.benefits %}
+                    <li>{{ benefit }}</li>
+                    {% endfor %}
+                </ul>
+                <a href="{% url 'contact' %}" class="btn btn-primary w-100">Request a Consultation</a>
+            </div>
+
+            <div class="card p-4 mt-4">
+                <h5>Other Services</h5>
+                <ul class="mb-0 list-unstyled">
+                    {% for other_slug, other in services_menu.items %}
+                    {% if other_slug != slug %}
+                    <li class="mb-2"><a href="{% url 'service_detail' other_slug %}">{{ other.title }}</a></li>
+                    {% endif %}
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
