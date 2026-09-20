@@ -1186,3 +1186,466 @@ box-shadow:0 20px 50px rgba(0,0,0,.15);
 padding:12px 35px;
 font-weight:600;
 }
+
+/* =========================================
+   TRAINING PAGE
+========================================= */
+
+.training-hero {
+    padding: 80px 0;
+    background: linear-gradient(
+        135deg,
+        #f3f8f6 0%,
+        #ffffff 55%,
+        #eef7f2 100%
+    );
+}
+
+.training-hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #073b35;
+    margin: 20px 0;
+}
+
+.training-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #52605d;
+    max-width: 650px;
+}
+
+.training-hero img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+
+/* Badge */
+
+.hero-badge,
+.section-badge {
+    display: inline-block;
+    background: #087f68;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   FEATURE BOXES
+========================================= */
+
+.feature-box {
+    height: 100%;
+    text-align: center;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #e7ecea;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
+}
+
+.feature-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.feature-box h5 {
+    color: #073b35;
+    font-weight: 600;
+}
+
+.feature-box p {
+    color: #66736f;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   TRAINING PROGRAMS
+========================================= */
+
+.training-section {
+    padding: 80px 0;
+    background: #f5f8f7;
+}
+
+.training-section h2,
+.documentation-section h2 {
+    color: #073b35;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.program-card {
+    height: 100%;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #e5ebe8;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-6px);
+    border-color: #0b8068;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09);
+}
+
+.program-icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.program-card h4 {
+    color: #073b35;
+    font-weight: 600;
+}
+
+.program-card p {
+    color: #66736f;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   LIST OF TRAINING
+========================================= */
+
+.training-list-card {
+    height: 100%;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e9e6;
+    border-radius: 18px;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.training-list-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    border-color: #0b8068;
+}
+
+.training-list-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.training-list-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7f5ef;
+    border-radius: 14px;
+    font-size: 25px;
+}
+
+.training-list-header h4 {
+    margin: 0;
+    color: #073b35;
+    font-weight: 600;
+}
+
+.training-list-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.training-list-card li {
+    margin-bottom: 11px;
+    color: #4f5d59;
+    line-height: 1.5;
+}
+
+.training-list-card li::marker {
+    color: #087f68;
+}
+
+
+/* =========================================
+   CUSTOM TRAINING NOTE
+========================================= */
+
+.training-custom-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 25px 30px;
+    background: #fff8e8;
+    border-left: 5px solid #f2a51a;
+    border-radius: 12px;
+}
+
+.note-icon {
+    font-size: 30px;
+}
+
+.training-custom-note h5 {
+    color: #073b35;
+    margin-bottom: 6px;
+}
+
+.training-custom-note p {
+    margin: 0;
+    color: #5d625f;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   DOCUMENTATION SECTION
+========================================= */
+
+.documentation-section {
+    padding: 80px 0;
+    background: #f5f8f7;
+}
+
+.documentation-section > .container > .text-center p {
+    max-width: 750px;
+    margin: 15px auto 0;
+    color: #65716d;
+}
+
+.document-card {
+    height: 100%;
+    padding: 28px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e3e9e6;
+    transition: all 0.3s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.document-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.document-card h5 {
+    color: #073b35;
+    font-weight: 600;
+}
+
+.document-card p {
+    color: #66736f;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+
+/* Employee Survey */
+
+.survey-box {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #dfe8e4;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.survey-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7f5ef;
+    border-radius: 16px;
+    font-size: 32px;
+}
+
+.survey-box h4 {
+    color: #073b35;
+    margin-bottom: 8px;
+}
+
+.survey-box p {
+    margin: 0;
+    color: #66736f;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 32px;
+    left: 10%;
+    right: 10%;
+    height: 3px;
+    background: #087f68;
+    z-index: 0;
+}
+
+.timeline-step {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    width: 18%;
+}
+
+.circle {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #087f68;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: 700;
+    border: 5px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.timeline-step h6 {
+    color: #073b35;
+    font-weight: 600;
+}
+
+.timeline-step p {
+    font-size: 13px;
+    color: #71807b;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.training-cta {
+    padding: 80px 20px;
+    background: linear-gradient(
+        135deg,
+        #07543f,
+        #087f68
+    );
+    color: white;
+}
+
+.training-cta h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 20px 0 15px;
+}
+
+.training-cta p {
+    font-size: 17px;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+.section-badge.light {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .training-hero {
+        padding: 55px 0;
+    }
+
+    .training-hero h1 {
+        font-size: 36px;
+    }
+
+    .training-hero img {
+        margin-top: 35px;
+    }
+
+    .timeline {
+        display: block;
+    }
+
+    .timeline::before {
+        display: none;
+    }
+
+    .timeline-step {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .survey-box {
+        align-items: flex-start;
+    }
+
+    .training-cta h2 {
+        font-size: 30px;
+    }
+
+}
+
+/* Natural Products */
+
+.natural-products-section {
+    background: #ffffff;
+}
+
+.natural-product-card {
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    background: #fff;
+}
+
+.natural-product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.natural-product-card:hover img {
+    transform: scale(1.05);
+}
